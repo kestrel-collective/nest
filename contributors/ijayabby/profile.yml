@@ -1,14 +1,13 @@
 # Your profile. Fill in name, intro and skills_developing in your own words.
 # Leave handle, cohort and joined as they are; they are set for you. docs/CONTRIBUTING.md explains every field.
 handle: ijayabby
-name: Replace this with the name you want on your page
+name: Ijay Abby
 cohort: 2026-11-09
 joined: 2026-11-09
-intro: Replace this with one or two sentences about where you are now, not where you want to be.
-skills_developing: []
-next: Replace this with the one thing you want to learn next.
+intro: A fullstack developer with 4 years of experience writing frontend architecture in JavaScript and TypeScript.
+skills_developing: [Rust, Opensource development]
 visibility:
   # private until Stage 2. Change it to public when your page is ready; change it back any time.
-  page: private
+  page: public
 # Work accepted by other projects goes here, newest first, with the merged pull request address. Leave it empty until there is some.
 projects: []
