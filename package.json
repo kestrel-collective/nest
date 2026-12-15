@@ -5,7 +5,7 @@
   "description": "Kestrel Collective's open-source onboarding project",
   "license": "MIT",
   "repository": "github:kestrel-collective/nest",
-  "homepage": "https://nest.kestrelcollective.org",
+  "homepage": "https://nest.kestrelcollective.tech",
   "type": "module",
   "engines": {
     "node": ">=20.3.0"

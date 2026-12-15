@@ -46,7 +46,7 @@ export const SITE = {
   slug,
   repoUrl: `https://github.com/${slug}`,
   release: pkg.version,
-  landingUrl: 'https://www.kestrelcollective.org',
+  landingUrl: 'https://www.kestrelcollective.tech',
 }
 
 /**

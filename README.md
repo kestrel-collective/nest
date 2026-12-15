@@ -2,7 +2,7 @@
 
 Nest is Kestrel Collective's open-source onboarding project. It is a real, maintained codebase whose purpose is to be the first open-source project a new contributor works in. Every contributor gets a page here that they build themselves, pull request by pull request, and that keeps growing with every verified contribution they make anywhere.
 
-The site is published at https://nest.kestrelcollective.org.
+The site is published at https://nest.kestrelcollective.tech.
 
 ## Two tracks
 

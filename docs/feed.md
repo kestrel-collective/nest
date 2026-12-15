@@ -1,8 +1,8 @@
 # The pages feed
 
-`GET https://nest.kestrelcollective.org/api/pages.json`
+`GET https://nest.kestrelcollective.tech/api/pages.json`
 
-One static JSON file, written at build time from the repository. No server, no authentication, no query parameters. The landing site at kestrelcollective.org reads it; anyone else may too.
+One static JSON file, written at build time from the repository. No server, no authentication, no query parameters. The landing site at kestrelcollective.tech reads it; anyone else may too.
 
 ## Shape
 
@@ -18,7 +18,7 @@ One static JSON file, written at build time from the repository. No server, no a
       "cohort": "2027-01",
       "stage": 3,
       "counts": { "external": 2, "shared": 1, "practice": 4 },
-      "url": "https://nest.kestrelcollective.org/p/a-github-login/"
+      "url": "https://nest.kestrelcollective.tech/p/a-github-login/"
     }
   ]
 }
