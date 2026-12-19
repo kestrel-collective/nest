@@ -56,7 +56,7 @@ Check it: a pull request that changes only `contributors/<handle>/` shows `maint
 
 The practice-counts, Cohort and Enrol workflows commit straight to `main`. They do it with a short-lived token from a GitHub App that the ruleset lets through. The Enrol workflow also opens the scaffold pull request and the stage issues with it: GitHub runs no workflows, so no required checks, for a pull request opened with the workflow's own token. Set it up before turning on the rule above.
 
-- [ ] Organisation **Settings**, **Developer settings**, **GitHub Apps**, **New GitHub App**. Name `kestrel-nest-bot` (any free name). Homepage `https://nest.kestrelcollective.org`. **Webhook**: untick **Active**.
+- [ ] Organisation **Settings**, **Developer settings**, **GitHub Apps**, **New GitHub App**. Name `kestrel-nest-bot` (any free name). Homepage `https://nest.kestrelcollective.tech`. **Webhook**: untick **Active**.
 - [ ] **Permissions**, **Repository permissions**: **Contents**, **Issues**, **Pull requests** and **Checks**, each **Read and write**. Nothing else (Metadata read-only is added by itself). Checks is for the `maintainer-gate` check (above). An app created earlier with Contents only: add the others on the app's page, then accept them on the installation (organisation **Settings**, **GitHub Apps**, `kestrel-nest-bot`, review the permission request). Until then enrolment fails with a message naming the permissions, and the Maintainer gate workflow cannot post its check.
 - [ ] **Where can this GitHub App be installed?**: **Only on this account**. **Create GitHub App**.
 - [ ] On the app's page note the **App ID**. Scroll to **Private keys**, **Generate a private key**: a `.pem` file downloads. Keep it in the password manager.
@@ -105,12 +105,12 @@ Every member is a collaborator with push access, and a workflow on any branch th
 - [ ] Environment variable `NODE_VERSION` = `20`.
 - [ ] Environment variable `PYTHON_VERSION` = `3.12`. The data step needs 3.11 or newer and fails the build, saying so, without it. The build image has Python already; this pins the version so an image update cannot change it.
 - [ ] Preview deployments: all branches (pull requests get a preview link).
-- [ ] Custom domain: `nest.kestrelcollective.org`.
+- [ ] Custom domain: `nest.kestrelcollective.tech`.
 
 ## DNS
 
-- [ ] At the DNS provider for `kestrelcollective.org`: CNAME `nest` to the Pages project hostname (`<project>.pages.dev`), proxied if the zone is on Cloudflare.
-- [ ] Wait for `curl -f https://nest.kestrelcollective.org/api/pages.json` to answer.
+- [ ] At the DNS provider for `kestrelcollective.tech`: CNAME `nest` to the Pages project hostname (`<project>.pages.dev`), proxied if the zone is on Cloudflare.
+- [ ] Wait for `curl -f https://nest.kestrelcollective.tech/api/pages.json` to answer.
 - [ ] Only then set `NEXT_PUBLIC_NEST_URL` in the landing site and redeploy it.
 
 ## Secrets
