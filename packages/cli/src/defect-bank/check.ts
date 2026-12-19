@@ -1,5 +1,13 @@
 import { spawnSync } from 'node:child_process'
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import {
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  realpathSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs'
 import { createRequire } from 'node:module'
 import { tmpdir } from 'node:os'
 import { basename, dirname, join } from 'node:path'
@@ -114,7 +122,7 @@ export function runTest(testFile: string, scaffoldRoot: string): TestRun {
         '--config',
         config,
         '--root',
-        dirname(testFile),
+        realpathSync(dirname(testFile)),
         '--reporter=json',
         `--outputFile=${report}`,
       ],
